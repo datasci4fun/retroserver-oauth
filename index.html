@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetroServer rclone</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f6368; --link: #1a5fb4; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #16171a; --fg: #e8e8ea; --muted: #a0a4ab; --link: #8ab4f8; } }
+  body { background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; padding: 48px 16px; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin: 0 0 8px; }
+  p.sub { color: var(--muted); margin-top: 0; }
+  a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+  <h1>RetroServer rclone</h1>
+  <p class="sub">A personal, single-user Google OAuth client.</p>
+  <p>RetroServer rclone is a private OAuth client used by its owner to let
+     <a href="https://rclone.org">rclone</a>, the open-source cloud storage tool, running on the owner's
+     home computer, access the owner's own Google Drive.</p>
+  <p>It is used for two things only:</p>
+  <ul>
+    <li><strong>Read-only access</strong> to a game library folder in the owner's Drive, so a self-hosted
+        game library server on the owner's private network can serve those files to the owner's own devices.</li>
+    <li><strong>Backups:</strong> writing backup files into a folder that the app itself creates in the owner's Drive.</li>
+  </ul>
+  <p>It is not a public service. It is not offered to, or used by, anyone other than its owner.</p>
+  <p><a href="privacy.html">Privacy Policy</a></p>
+</main>
+</body>
+</html>
